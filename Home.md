@@ -10,10 +10,18 @@ which is Figure 6 presented in our paper arXiv:2402.14092, you can just
 * Unzip the file
 * Run the jupyter notebook `Bounds.ipynb`
 
-The references to cite to use the plots are the following and they are included in the bib.bib file
+The references to cite to use the plots are the following:
 
-bibliography:
-  - bib.bib
+<https://inspirehep.net/files/788c2d273d0eadc78257525a8d4787d8>
+
+<https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.88.015004>
+
+<https://doi.org/10.1103/PhysRevLett.126.021104>
+
+<https://doi.org/10.1140/epjc/s10052-019-7542-5>
+
+<https://iopscience.iop.org/article/10.1088/1475-7516/2024/12/023>
+
 
 
 
